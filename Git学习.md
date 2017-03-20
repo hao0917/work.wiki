@@ -2,6 +2,17 @@
 --------
 ### 以后版本控制需要使用Git了，但因以前一直使用的SVN因此需要学习，现在把常用命令总结一下  
 --------
+常用BASH命令
+pwd 查看文件目录结构  
+ls  显示目录下所有文件  
+cd  切换目录  
+mkdir 创建目录  
+touch 创建文件  
+rm  删除文件  
+rm -r 删除目录  
+mv 重命名（mv 原文件名 新文件名） 
+
+
 git config --global user.name "XX"  
 git config --global user.email "XX"  
 
